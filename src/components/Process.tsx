@@ -51,8 +51,8 @@ const Process = () => {
 
       <div className="zigzag-container">
         {steps.map((step, index) => (
-          <div 
-            key={step.id} 
+          <div
+            key={step.id}
             className={`zigzag-row ${index % 2 !== 0 ? 'reverse' : ''}`}
             ref={(el) => { rowRefs.current[index] = el; }}
           >
